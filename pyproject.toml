@@ -1,0 +1,27 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "resale-sku-label-sheet-cli"
+version = "0.1.0"
+description = "Fast, offline CLI to generate printable 3-column by 10-row HTML label sheets and plain-text previews from inventory CSVs."
+readme = "README.md"
+requires-python = ">=3.8"
+license = { text = "MIT" }
+authors = [
+    { name = "Asdale Dynamics, LLC" }
+]
+keywords = ["reselling", "inventory", "labels", "cli", "ecommerce"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+    "Environment :: Console",
+]
+
+[project.scripts]
+resale-labels = "resale_labels.cli:main"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
